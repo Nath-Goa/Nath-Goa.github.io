@@ -109,7 +109,7 @@ a:focus-visible { outline: 2px solid var(--acid); outline-offset: 5px; }
 .esim-bottom { display: flex; justify-content: space-between; align-items: end; font-size: .7rem; letter-spacing: .14em; }
 .esim-bottom strong { font-size: 1.65rem; letter-spacing: -.06em; }
 
-/* The second project mirrors the first: art on the left, in the restaurant's own colours. */
+/* The projects alternate sides. A mirrored one has its art on the left, like the restaurant demo here, in the restaurant's own colours. */
 .project-link + .project-link { margin-top: clamp(28px,4vw,48px); }
 .project-link--reverse { grid-template-columns: 1.1fr .9fr; }
 .project-link--reverse .project-art { order: -1; border-radius: 28px 0 0 28px; }
@@ -129,7 +129,7 @@ a:focus-visible { outline: 2px solid var(--acid); outline-offset: 5px; }
 .menu-card-bottom { display: flex; justify-content: space-between; align-items: end; gap: 8px; color: #5a463c; font-size: 4.5cqw; letter-spacing: .14em; white-space: nowrap; }
 .menu-card-bottom strong { color: #0f6a6e; font-family: Georgia, serif; font-size: 12cqw; letter-spacing: -.02em; }
 
-/* The third project returns to art on the right: the coffee page's monsoon blue, with rain, and its kraft bag. */
+/* The coffee project has its art on the right: the coffee page's monsoon blue, with rain, and its kraft bag. */
 .project-art--coffee { background: repeating-linear-gradient(104deg,transparent 0 26px,rgba(234,245,249,.07) 26px 27px),radial-gradient(circle at 45% 44%,#cfdcdc 0%,#86a2ad 34%,#3e5c6e 72%,#263d4c 100%); }
 .project-art--coffee::before,.project-art--coffee::after { border-color: rgba(238,247,250,.38); }
 .rain-arc { position: absolute; width: 130%; aspect-ratio: 1; border: 1px dashed rgba(236,246,250,.28); border-radius: 50%; transform: scale(1,.5) rotate(-12deg); }
@@ -145,7 +145,7 @@ a:focus-visible { outline: 2px solid var(--acid); outline-offset: 5px; }
 .coffee-bag-origin { margin-top: 4cqw; padding-top: 4cqw; border-top: 1px solid #cdb9a2; color: #5e4838; font-size: 4.8cqw; font-weight: 600; line-height: 1.3; }
 .coffee-bag-spec { margin-top: 3cqw; font-size: 4.8cqw; font-weight: 800; white-space: nowrap; }
 
-/* The fourth project mirrors the third: art on the left, the clinic's limewash wall and doorway arches, with its appointment card. */
+/* The dentist project mirrors the coffee one: art on the left, the clinic's limewash wall and doorway arches, with its appointment card. */
 .project-art--clinic { --clinic-card: min(46cqw,260px); --clinic-rise: .94; container-type: inline-size; background: radial-gradient(circle at 55% 44%,#fdfbf5 0%,#f5efe2 36%,#e1e8dd 74%,#c7d5c5 100%); }
 .project-art--clinic::before,.project-art--clinic::after { border-color: rgba(31,74,58,.2); }
 .clinic-arc { position: absolute; width: 130%; aspect-ratio: 1; border: 1px dashed rgba(31,74,58,.26); border-radius: 50%; transform: scale(1,.5) rotate(20deg); }
@@ -165,6 +165,27 @@ a:focus-visible { outline: 2px solid var(--acid); outline-offset: 5px; }
 .clinic-card-rows em { color: #be2a6a; }
 .clinic-card-foot { position: relative; align-self: stretch; margin: auto 3.5cqw 3.5cqw; padding: 6.6cqw 0 3.6cqw; border-radius: 3px; background: #1f4a3a; color: #f7f0e4; font-size: 5cqw; font-weight: 600; text-align: center; white-space: nowrap; }
 .clinic-card-foot::before { content: ""; position: absolute; top: 2cqw; inset-inline: 6cqw; height: 2.9cqw; background: #c7cbbf; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='18'%3E%3Cpath d='M2.75 18V10.75a9.25 9.25 0 0 1 18.5 0V18' fill='none' stroke='black' stroke-width='1.5'/%3E%3C/svg%3E") 0 0 / 3.87cqw 2.9cqw space no-repeat; }
+
+/* The first project on the page is a live client site, so its art is the site itself: a browser window in Star Light's own colours, over the River Sal at night. Its art is on the left. */
+.project-art--starlight { background: radial-gradient(circle at 13% 17%,#fae2aa 0 1.5px,transparent 2.5px),radial-gradient(circle at 37% 8%,#fae2aa 0 1px,transparent 2px),radial-gradient(circle at 83% 13%,#fae2aa 0 2px,transparent 3px),radial-gradient(circle at 92% 55%,#fae2aa 0 1px,transparent 2px),radial-gradient(circle at 78% 89%,#fae2aa 0 1.5px,transparent 2.5px),radial-gradient(circle at 22% 87%,#fae2aa 0 1px,transparent 2px),radial-gradient(circle at 7% 60%,#fae2aa 0 2px,transparent 3px),radial-gradient(circle at 55% 44%,#6f9c98 0%,#2f6a6c 36%,#0f474a 74%,#06343a 100%); }
+.project-art--starlight::before,.project-art--starlight::after { border-color: rgba(250,226,170,.3); }
+.river-arc { position: absolute; width: 130%; aspect-ratio: 1; border: 1px dashed rgba(250,226,170,.28); border-radius: 50%; transform: scale(1,.5) rotate(16deg); }
+.site-window { position: relative; z-index: 1; display: flex; flex-direction: column; width: min(48%,300px); aspect-ratio: .74; overflow: hidden; border-radius: 14px; background: #fbf4e6; color: #2a140c; box-shadow: -25px 32px 70px rgba(2,24,28,.55); container-type: inline-size; transform: perspective(900px) rotateY(17deg) rotateZ(9deg); transition: transform .5s cubic-bezier(.2,.8,.2,1); }
+.project-link:is(:hover,:focus-visible) .site-window { transform: perspective(900px) rotateY(7deg) rotateZ(4deg) translateY(-10px); }
+.site-window-bar { display: flex; flex: none; align-items: center; height: 12cqw; padding: 0 5cqw; border-bottom: 1px solid #dbcbb9; background: #ede3d2; }
+.site-window-bar i { flex: none; width: 2.6cqw; aspect-ratio: 1; margin-right: 12.4cqw; border-radius: 50%; background: #bf4306; box-shadow: 4.2cqw 0 #f5ae39,8.4cqw 0 #003c3f; }
+.site-window-bar span { flex: 1; padding: 1.5cqw 0; border-radius: 100px; background: #fffbf3; color: #684f41; font-size: 4.3cqw; font-weight: 600; text-align: center; white-space: nowrap; }
+.site-window-page { display: flex; flex: 1; flex-direction: column; align-items: center; min-height: 0; padding: 5cqw 6cqw 6cqw; text-align: center; }
+.site-window-page strong { display: flex; align-items: center; gap: 2.4cqw; font-family: Georgia, serif; font-size: 9.5cqw; font-weight: 400; letter-spacing: -.02em; line-height: 1; white-space: nowrap; }
+.site-window-page strong::before { content: ""; flex: none; width: 8.5cqw; aspect-ratio: 1; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%23d5261c'/%3E%3Cpath d='M7 18 13.5 11.5M13.5 11.5 15 6M13.5 11.5 17.2 7.4M13.5 11.5 18.6 9.6' fill='none' stroke='%23fff' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat; }
+.site-window-nav { margin-top: 3.4cqw; color: #bf4306; font-size: 3.6cqw; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; white-space: nowrap; word-spacing: 2cqw; }
+/* The hero photo on the real site is a fish thali, drawn here as a steel plate with rice and two bowls. */
+.site-window-photo { flex: 1; align-self: stretch; min-height: 0; margin-top: 4cqw; background: radial-gradient(circle at calc(50% - 7.5cqw) calc(50% - 6cqw),#f5ae39 0 4.6cqw,#c4861c 4.8cqw 5.6cqw,transparent 5.8cqw),radial-gradient(circle at calc(50% + 7.5cqw) calc(50% - 6cqw),#bf4306 0 4.6cqw,#8c3204 4.8cqw 5.6cqw,transparent 5.8cqw),radial-gradient(circle at 50% calc(50% + 7cqw),#fffbf3 0 6.6cqw,transparent 6.8cqw),radial-gradient(circle at 50% 50%,#e7e2d7 0 17cqw,#c8c1b2 17.2cqw 18.4cqw,transparent 18.6cqw),#003c3f; }
+.site-window-kicker { margin-top: 4cqw; color: #bf4306; font-size: 3.5cqw; font-weight: 700; letter-spacing: .18em; white-space: nowrap; }
+.site-window-headline { margin-top: 2.6cqw; font-family: Georgia, serif; font-size: 7.2cqw; letter-spacing: -.01em; line-height: 1.16; }
+.site-window-buttons { display: flex; gap: 2.4cqw; margin-top: 4.4cqw; font-size: 3.3cqw; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; }
+.site-window-buttons > * { padding: 2.6cqw 3.6cqw; border: 1px solid #2a140c; }
+.site-window-buttons b { border-color: #bf4306; background: #bf4306; color: #fffbf3; font-weight: 700; }
 
 .about-section { position: relative; padding: clamp(110px,13vw,190px) 0 100px; background: radial-gradient(circle at 78% 20%,#1b3b28,transparent 48%),var(--dark); }
 .about-section .section-topline { border-color: rgba(233,246,229,.22); color: #9db69f; }
@@ -244,6 +265,7 @@ a:focus-visible { outline: 2px solid var(--acid); outline-offset: 5px; }
   .esim-card { width: min(58%,275px); }
   .menu-card { width: min(62%,240px); padding: 18px; }
   .coffee-bag { width: min(50%,210px); }
+  .site-window { width: min(50%,200px); }
   .project-art--clinic { --clinic-card: min(54cqw,210px); --clinic-rise: .72; }
   .clinic-arches::before { inset: -8% -10% 0 10%; }
   .about-section { padding-top: 100px; }
@@ -265,6 +287,7 @@ a:focus-visible { outline: 2px solid var(--acid); outline-offset: 5px; }
   .project-info h3 { margin-top: 65px; }
   .project-art { min-height: 440px; border-radius: 0 0 28px 28px; }
   .project-art--clinic { --clinic-card: min(46cqw,230px); --clinic-rise: .72; }
+  .site-window { width: min(44%,250px); }
 }
 
 /* Short screens (landscape phones, a laptop at 200% zoom): the pinned opening has to fit, or its copy and button sit below the fold. */
@@ -299,8 +322,8 @@ a:focus-visible { outline: 2px solid var(--acid); outline-offset: 5px; }
 /* High contrast drops background colours, so the coffee bag keeps an outline */
 @media (forced-colors: active) {
   .coffee-bag,.coffee-bag-label { border: 1px solid CanvasText; }
-  /* The cards, the main button and the appointment card are shaped only by fills, so they get outlines too */
-  .project-link,.stage-cta,.clinic-card,.clinic-card-foot { border: 1px solid CanvasText; }
+  /* The cards, the main button, the appointment card and the browser window are shaped only by fills, so they get outlines too */
+  .project-link,.stage-cta,.clinic-card,.clinic-card-foot,.site-window { border: 1px solid CanvasText; }
   /* aria-disabled does not get the system grey that disabled did */
   .section-nav-button[aria-disabled="true"] { color: GrayText; }
 }
